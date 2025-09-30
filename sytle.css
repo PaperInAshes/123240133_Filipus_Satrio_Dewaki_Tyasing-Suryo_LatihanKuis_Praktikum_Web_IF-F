@@ -1,0 +1,119 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background:  #1A1A1A;
+    background-position: 800px 300px;
+    background-image: radial-gradient(circle, rgba(95, 48, 248, 1) 0%, rgba(252, 136, 103, 1) 27%, rgba(26, 26, 26, 1) 47%);
+    backdrop-filter: blur(50px);
+    background-repeat: no-repeat; 
+    min-height: 100vh;
+}
+
+header{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.button-kanan{
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.button-kanan button{
+    background-color:  #2D272A;
+    color: aliceblue;
+    border: none;
+    padding: 15px;
+    border-radius: 13%;
+    margin: 5px;
+}
+
+.button-kanan button:hover{
+    background-color:  rgba(43,39,41, 0.7);
+}
+
+.judul{
+    margin-bottom: 0px;
+
+    font-size: 50px;
+    background-image: linear-gradient(to right, #5f30f8, #d000c4, #f90993, #ff5772, #fc8867);
+    max-width: fit-content;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent
+}   
+
+.judul-kiri p{
+    margin-top: 0px;
+    color: #8F8F8F;
+    max-width: 550px;
+}
+
+
+.carosel{
+    gap: 30px;
+    display: flex;
+    padding-top: 50px;
+    padding-left: 320px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+
+}
+
+.card{
+    background-color: rgba(33,33,33, 0.6);
+    width: 350px;
+    border-radius: 5%;
+    flex-shrink: 0;
+}
+
+.card p{
+    color: rgb(180, 186, 191);
+    max-width: 300px;
+    padding: 25px;
+    padding-bottom: 20px;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.bintang{
+    justify-self: center;
+    display: flex;
+    gap: 4px;
+}
+
+.nyala{
+    color: gold;
+}
+
+.mati{
+    color: #8F8F8F;
+}
+
+.profil{
+    justify-self: center;
+    margin: 10px;
+}
+
+.profil img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.bawah-profil{
+    justify-self: center;
+    padding-bottom: 25px;
+}
+
+.bawah-profil h1{
+    margin: 0pt;
+    font-size: 28px;
+    color: aliceblue;
+}
+
+.bawah-profil p{
+    margin: 0pc;
+    padding: 0%;
+    font-size: small;
+    color:  rgb(180, 186, 191);
+}
